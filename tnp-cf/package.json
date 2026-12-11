@@ -1,0 +1,3 @@
+{"name":"tn-police-command","version":"2.0.0","private":true,"type":"module",
+ "scripts":{"seed":"node scripts/seed.mjs","dev":"wrangler d1 migrations apply DB --local && wrangler dev","deploy":"wrangler deploy","test":"node scripts/test.mjs"},
+ "devDependencies":{"wrangler":"^4.0.0"}}
